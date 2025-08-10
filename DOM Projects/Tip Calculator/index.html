@@ -1,0 +1,72 @@
+<!doctype HTML>
+<html>
+	<head>
+		<title>Project-2 Share & Split Calculator (Tip Calculator)</title>
+		<meta charset="UTF-8">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="/style.css" />
+		<link href="https://fonts.googleapis.com/css22?family_Plus+Jakarta+Sans:wght@400; 500; 600; 700&display=swap"
+rel="stylesheet"/>
+<!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all. min.css"/> -->
+	</head>
+	<body>
+				<div class="header">
+					<h1 id="title">Split & Share</h1>
+					<p class="description">
+						The Smart way to calculate bills with friends.Perfect for dining out,
+						group activities,or shared expenses.Get instant calculations with fair splits
+						and detailed breakdown.
+					</p>
+				</div>
+				<div class="container">
+					<div class="tip-calculator">
+					
+<div class="input-group">
+<label  for="bill-amount"><i class="fa-solid fa-receipt"></i>BILL AMOUNT</label>
+<input type="number" id="bill-amount" placeholder="Enter the total bill amount"/>
+</div>
+
+<div class="input-group">
+<label for="rating"><i class="fa-solid fa-star"><!--harshalahari--></i>SERVICE RATING</label>
+<select
+id="rating">
+	<option	value="0.2">Exceptional-20%</option>
+	<option value="0.15">Great</option>
+	<option value="0.1">Good</option>
+	<option value="0.05">Fair</option>
+</select>
+
+</div><div class="input-group">
+<label for="Npeople"> <i class="fa-solid fa-users"></i>NUMBER OF PEOPLE</label>
+<input  id="Npeople" type="number" placeholder="How many people?" min=1 value=1 />
+</div>
+<button id="calculateSplit"><i class="fa-solid fa-calculator"></i>Calculate Split</button>
+						</div>
+
+						<div class="results-breakdown">
+<h2>Breakdown</h2>
+<div class="breakdown-grid">
+	<div class="breakdown-item">
+<p>Tip Amount</p>
+<span id="tip-amount">$0.00</span>
+	</div>
+	<div class="breakdown-item">
+		<p>Total Bill</p>
+<span id="total">$0.00</span>
+	</div>
+	<div class="breakdown-item">
+		<p>Per Person</p>
+		<span id="per-person">$0.00</span>
+	</div>
+	<div class="breakdown-item">
+		<p>Tip Per Person</p>
+<span id="tip-pPerson">$0.00</span>
+	</div>
+</div>
+						</div>
+					</div>
+			
+		<script src="/script.js"></script>
+	</body>
+</html>

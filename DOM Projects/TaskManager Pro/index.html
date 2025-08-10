@@ -1,0 +1,42 @@
+<!doctype HTML>
+<html>
+	<head>
+		<title>Task Manager Pro</title>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="/style.css" />
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+		<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+		 rel="stylesheet">
+	</head>
+	<body>
+		<div class="container">
+<div class="header">
+	<i  class="fa-solid fa-tasks task-icon"></i>
+	<h1>TaskMaster Pro</h1>
+	<p class="subtitle">Your Personal task Management Solution <i class="fa-solid fa-star"></i></p>
+</div>
+
+<div class="input-section">
+	<div class="input-wrapper">
+		<i class="fa-solid fa-pencil input-icon"></i>
+		<input type="text" id="todoInput" placeholder="Enter your task">
+	</div>
+	<button id="addTodoBtn" class="add-btn">
+	<i class="fa-solid fa-plus"></i>
+	<span>Add Task</span>
+</button>
+</div>
+
+<div class="filters">
+	<button class="filter-btn active" data-filter="all"><i class="fa-solid fa-list"></i> All</button>
+		<button class="filter-btn " data-filter="completed"><i class="fa-solid fa-check"></i>Completed</button>
+	<button class="filter-btn " data-filter="pending"><i class="fa-solid fa-clock"></i>Pending</button>
+</div>
+<ul id="todoList"></ul>
+		</div>
+	
+
+		<script src="/script.js"></script>
+	</body>
+</html>
